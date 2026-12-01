@@ -31,3 +31,6 @@ for col in ['WIN', 'PTS', 'PTS_ALLOWED', 'PLUS_MINUS']:
 
 bos = df[df['TEAM_ABBREVIATION'] == 'BOS']
 print(bos[bos['SEASON_ID'] == 22019][['GAME_DATE', 'WIN', 'WIN_L5', 'WIN_SEASON']].head(3))
+
+df.to_csv("data/processed/team_features.csv", index=False)
+print("Saved", df.shape, "to data/processed/team_features.csv")
